@@ -174,7 +174,7 @@ These are intended for:
 
 A short video demonstrating the final behavior is available at:
 
-> **Video link:** `https://...`  <!-- TODO: insert YouTube / Drive link -->
+> **Video link:** `https://www.youtube.com/watch?v=gNbmyyafrI0`  
 
 The video follows the **Explain → Show → Try** structure:
 
@@ -184,7 +184,49 @@ The video follows the **Explain → Show → Try** structure:
 
 ---
 
-## 8. License
+## 8. Documentation & Teaching Materials
+Deliverable	Format	Location
+Tutorial Docs	PDF	docs/BehaviorTree_Tutorial_YuhengLi.pdf
+Slides	PDF	docs/BehaviorTree_Tutorial_Slide_Yuheng.pdf
+Exercises	PDF	docs/BehaviorTree_Tutorial_Assessment_YuhengLi.pdf
+Solutions	PDF	docs/BehaviorTree_Tutorial_Assessment_Key_YuhengLi.pdf
+Debugging Guide	PDF	docs/BehaviorTree_Tutorial_Debugging_Guide_YuhengLi.pdf
+Pedagogical Report	PDF	docs/Pedagogical_Report.pdf
+Starter Template Scene	Unity Scene	Assets/Scenes/BT_Student_Starter.unity
+
+Everything required for student learning and teaching adoption is included.
+
+
+## 9. How to Run the Project
+
+1. Open in Unity (LTS recommended)
+2. Load scene: Assets/Scenes/BT_Demo_Complete.unity
+3. Press ▶ Play
+4. Player controls: W A S D
+
+Watch how Guard behavior dynamically switches:
+
+Condition	Behavior	BT Leaf
+Player unseen	Patrol	PatrolAction
+Player seen (far)	Chase	ChaseAction
+Player mid range	Move & Shoot	MoveShootAction
+Player close	Stand & Shoot	StandShootAction
+Player hidden behind cover	Search Last Seen	SearchLastSeenAction
+
+## 10. Suggested Extensions for Students
+
+Add Low HP Escape logic (Condition + FleeAction)
+
+Add Hearing perception using trigger colliders
+
+Add Idle Wait + Look Around at patrol points
+
+Record success path of BT in UI for debugging
+
+Starter TODOs already included in student scene.
+
+
+## 11. License
 
 This project is released under the MIT License.
 See [`LICENSE`](./LICENSE) for details.
